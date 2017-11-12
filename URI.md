@@ -27,10 +27,18 @@ is cleaned, validated, and minimally escaped.
 
 Some examples that will cause an error:
 
-| Invalid | input |
-Reason
-ldap://host.com
-Scheme must be http or https
+| Invalid input | Reason |
+| --- | --- |
+| ldap://host.com | Scheme must be http or https |
+| | |
+| | |
+| | |
+| | |
+| | |
+
+
+
+
 http://host.com:-1
 Invalid port
 http://host..com
