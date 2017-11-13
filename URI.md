@@ -17,7 +17,7 @@ are guaranteed to get a perfectly-created URI.
                   .path("/maps/")
                   .query("q", "Búðardalur")
                   .create()
-                  .toURI());
+                  .uri());
 ```
 
 ## From an existing URL 
